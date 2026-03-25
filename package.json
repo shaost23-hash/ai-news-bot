@@ -1,0 +1,15 @@
+{
+  "name": "ai-news-bot",
+  "version": "1.0.0",
+  "description": "Тестовый проект для проверки всех MCP инструментов МультиТерминала.",
+  "main": "scraper.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}
